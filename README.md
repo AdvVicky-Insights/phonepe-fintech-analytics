@@ -230,4 +230,5 @@ Passionate about building AI-powered systems, analytics dashboards, and real-wor
 
 ---
 
-# ⭐ If you found this project useful, consider giving it a star!
+# ⭐ If you found this project useful, consider giving it a star!# phonepe-fintech-analytics
+End-to-end FinTech Data Analytics Platform using Python, PostgreSQL, SQL, Streamlit,  and GeoSpatial Visualization for analyzing PhonePe Pulse transaction trends, user engagement, insurance growth, and market expansion opportunities across India.
